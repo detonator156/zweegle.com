@@ -654,12 +654,9 @@ If you have any questions or information that I might find useful, please send a
 ### Feedback
 
 - Adrian (9996)
-- Dive
 - Fedew
 - Lordz19
 - Goose
-- Landonjames
-- Morningstar
 - Paperjammer
 
 ### Tracker Team
